@@ -44,8 +44,9 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-# PowerPoint presentations & temp lock files
+# PowerPoint presentations, private PDF notes & temp lock files
 *.pptx
 ~$*.pptx
+*.pdf
 docs/presentation_assets/
 

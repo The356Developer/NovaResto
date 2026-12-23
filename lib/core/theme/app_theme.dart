@@ -2,11 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:novaresto/core/theme/app_colors.dart';
 
-/// NovaResto Material 3 theme — flat, document-like, high-contrast direction
-/// inspired by MX-LAB design principles:
-/// - Tight, crisp border radii (6–8px) instead of bubbly pills
-/// - Hierarchy via typography, whitespace, and 1px hairlines (no nested cards/shadows)
-/// - Short, readable buttons (>= 48px tap targets) with bold contrast
+/// NovaResto Material 3 theme — flat, high-contrast editorial direction:
+/// - Crisp border radii (6–8px) for a clean modern look
+/// - Hierarchy via typography, whitespace, and 1px hairlines
+/// - Clear buttons (>= 48px tap targets) with strong contrast
 abstract final class AppTheme {
   static ThemeData get light {
     final baseText = GoogleFonts.dmSansTextTheme();

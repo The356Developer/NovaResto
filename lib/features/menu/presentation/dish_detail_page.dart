@@ -147,7 +147,7 @@ class _DishDetailPageState extends State<DishDetailPage> {
                       ],
                       const SizedBox(height: 18),
 
-                      // Single flat sheet grouped by hairlines (MX-LAB pattern)
+                      // Single flat sheet grouped by hairlines
                       Container(
                         decoration: BoxDecoration(
                           color: AppColors.surface,
